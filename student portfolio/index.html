@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Student <span>Profile</span></h1>
+    <p class="subtitle">Academic Year 2025 – 2026</p>
+  </header>
+
+  <main>
+    <section class="card" id="about">
+      <h2>About Me</h2>
+
+      <div class="profile-grid">
+
+        <div class="profile-img-wrap">
+          <img
+            src="https://i.pinimg.com/736x/66/ec/83/66ec83fd36413d69d00573958cc023f1.jpg"
+            alt="Profile photo of Snehasmruti sahoo"
+          />
+          <p class="img-caption">snehasmruti</p>
+        </div>
+
+        <ul class="details-list">
+          <li>
+            <span class="label">Name</span>
+            <span class="value">Snehasmruti Sahoo</span>
+          </li>
+          <li>
+            <span class="label">Roll Number</span>
+            <span class="value">CS2024054</span>
+          </li>
+          <li>
+            <span class="label">Email</span>
+            <span class="value">snehasmruti.sahoo@university.edu.in</span>
+          </li>
+          <li>
+            <span class="label">Course</span>
+            <span class="value">B.Tech – Computer Science &amp; Engineering</span>
+          </li>
+          <li>
+            <span class="label">Year</span>
+            <span class="value">2nd Year (Semester IV)</span>
+          </li>
+          <li>
+            <span class="label">Institution</span>
+            <span class="value">National Institute of Technology, Mumbai</span>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <section class="card" id="education">
+      <h2>Educational Qualifications</h2>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Qualification</th>
+              <th>Institution</th>
+              <th>Board / University</th>
+              <th>Year</th>
+              <th>Result</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>B.Tech (Pursuing)</td>
+              <td>NIT Bhubaneswar</td>
+              <td>NIT Bhubaneswar</td>
+              <td>2023 – Present</td>
+              <td>8.7 CGPA</td>
+            </tr>
+            <tr>
+              <td>Class XII (PCM)</td>
+              <td>Delhi Public School, Delhi</td>
+              <td>CBSE</td>
+              <td>2023</td>
+              <td>94.6%</td>
+            </tr>
+            <tr>
+              <td>Class X</td>
+              <td>Delhi Public School, Delhi</td>
+              <td>CBSE</td>
+              <td>2021</td>
+              <td>97.2%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" id="hobbies">
+      <h2>Hobbies &amp; Interests</h2>
+
+      <ul class="hobbies-list">
+        <li>Competitive Programming</li>
+        <li>Open Source Contribution</li>
+        <li>Chess</li>
+        <li>Photography</li>
+        <li>Reading Science Fiction</li>
+        <li>Badminton</li>
+        <li>Music Production</li>
+      </ul>
+    </section>
+
+    <section class="card" id="schedule">
+      <h2>Daily Schedule</h2>
+
+      <ol class="schedule-list">
+        <li><strong>6:00 AM</strong> — Wake up, morning exercise &amp; yoga</li>
+        <li><strong>7:30 AM</strong> — Breakfast and newspaper reading</li>
+        <li><strong>8:30 AM</strong> — Attend morning lectures at college</li>
+        <li><strong>1:00 PM</strong> — Lunch break with friends</li>
+        <li><strong>2:00 PM</strong> — Afternoon lab sessions / practical classes</li>
+        <li><strong>5:00 PM</strong> — Outdoor sports – badminton or cricket</li>
+        <li><strong>6:30 PM</strong> — Self-study: review notes &amp; solve assignments</li>
+        <li><strong>8:30 PM</strong> — Dinner and leisure (music / reading)</li>
+        <li><strong>10:00 PM</strong> — Competitive programming practice</li>
+        <li><strong>11:30 PM</strong> — Sleep</li>
+      </ol>
+    </section>
+
+  
+    <section class="card" id="contact">
+      <h2>Contact Me</h2>
+      <p class="form-intro">Have a question or want to collaborate? Fill in the form below.</p>
+
+      <form id="contactForm" novalidate>
+
+        <div class="form-group">
+          <label for="contact-name">Your Name</label>
+          <input
+            type="text"
+            id="contact-name"
+            name="name"
+            placeholder="e.g. Priya Patel"
+          />
+          <span class="error-msg" id="nameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-email">Your Email</label>
+          <input
+            type="email"
+            id="contact-email"
+            name="email"
+            placeholder="you@example.com"
+          />
+          <span class="error-msg" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-message">Message</label>
+          <textarea
+            id="contact-message"
+            name="message"
+            placeholder="Write your message here…"
+          ></textarea>
+          <span class="error-msg" id="messageError"></span>
+        </div>
+
+        <button type="submit" class="btn-submit">Send Message</button>
+
+        <p class="success-msg" id="successMsg"></p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Virat Kohli &mdash; Student Profile</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
